@@ -19,6 +19,7 @@ export const Search = ({ hasError, onSubmit }: SearchProps) => {
 
 		if (typeof username === 'string') {
 			onSubmit(username);
+			searchRef.current?.reset();
 		}
 	};
 
