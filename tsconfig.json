@@ -9,14 +9,14 @@
 		"strict": true,
 		"forceConsistentCasingInFileNames": true,
 		"noFallthroughCasesInSwitch": true,
-		"moduleResolution": "node",
+		"moduleResolution": "bundler",
 		"module": "esnext",
 		"resolveJsonModule": true,
 		"isolatedModules": true,
 		"noEmit": true,
 		"jsx": "react-jsx",
-		"baseUrl": "./src",
-		"types": ["vite/client"]
+		"ignoreDeprecations": "6.0",
+		"baseUrl": "./src"
 	},
 	"include": ["src"],
 	"exclude": ["templates", "node_modules"]

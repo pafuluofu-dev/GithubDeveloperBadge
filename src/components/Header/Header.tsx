@@ -1,11 +1,9 @@
 import styles from './Header.module.sass';
+import { ThemeSwitcher } from '../ThemeSwitcher/ThemeSwitcher';
 
-interface HeaderProps {}
-
-export const Header = ({}: HeaderProps) => (
-	<div
-		className={styles.Header}
-		data-testid='Header'>
-		Header Component
+export const Header = () => (
+	<div className={styles.header}>
+		<div className={styles.logo}>Github developer badge</div>
+		<ThemeSwitcher />
 	</div>
 );
