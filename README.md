@@ -21,14 +21,20 @@ npm run build
 npm run preview
 ```
 
+## App features
+
+- Search GitHub users by username using the GitHub REST API.
+- View a user's avatar, profile details, and repository/follower statistics.
+- Start with a sample profile; unsuccessful searches show a "No results" message.
+
 ## Project contents
 
 - React 18 and TypeScript
 - Vite with the React plugin
 - Sass modules and the existing component generator/templates
 
-The app entry point is `src/App.tsx`. The starter currently leaves the app UI
-empty so the badge experience can be implemented there.
+The app entry point is `src/App.tsx`. GitHub profile data is mapped to the
+display model in `src/utils/extract-local-user.ts`.
 
 ## GitHub Pages
 

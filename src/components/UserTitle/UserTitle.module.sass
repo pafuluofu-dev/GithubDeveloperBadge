@@ -7,8 +7,11 @@
     --utitle-color: var(--white)
     --ujoined-color: var(--white)
 
-.userTitle
-  h2
+.user-title
+  font-size: 1rem
+  justify-self: end
+
+  &__name
     font-size: 1rem
     line-height: 1.5
     font-weight: 700
@@ -17,7 +20,7 @@
     @media (min-width: 767px)
       font-size: 1.5rem
 
-  h3
+  &__login
     color: var(--main-color)
     font-size: 0.75rem
     line-height: 1.5
@@ -25,10 +28,7 @@
     &::before
       content: '@'
 
-  &
-    font-size: 1rem
-
-  span
+  &__joined
     color: var(--ujoined-color)
     font-size: 0.75rem
     line-height: 1.5
@@ -36,10 +36,6 @@
 
     &::before
       content: 'Joined '
-
-  &
-    font-size: 1rem
-    justify-self: end
 
   @media (min-width: 1024px)
     display: grid

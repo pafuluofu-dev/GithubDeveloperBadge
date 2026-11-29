@@ -8,7 +8,7 @@ export interface UserStatProps extends Pick<
 > {}
 
 export const UserStat = ({ repos, followers, following }: UserStatProps) => (
-	<div className={styles.userStat}>
+	<div className={styles['user-stat']}>
 		<UserStatItem
 			title='Repositories'
 			value={repos}

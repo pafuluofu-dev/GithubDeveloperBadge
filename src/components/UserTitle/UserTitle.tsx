@@ -15,10 +15,10 @@ const localeDate = new Intl.DateTimeFormat('en-GB', {
 export const UserTitle = ({ name, login, created }: UserTitleProps) => {
 	const joinedDate = localeDate.format(new Date(created));
 	return (
-		<div className={styles.userTitle}>
-			<h2>{name}</h2>
-			<h3>{login}</h3>
-			<span>{joinedDate}</span>
+		<div className={styles['user-title']}>
+			<h2 className={styles['user-title__name']}>{name}</h2>
+			<h3 className={styles['user-title__login']}>{login}</h3>
+			<span className={styles['user-title__joined']}>{joinedDate}</span>
 		</div>
 	);
 };

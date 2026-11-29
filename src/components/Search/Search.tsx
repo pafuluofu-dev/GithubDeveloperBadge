@@ -30,19 +30,21 @@ export const Search = ({ hasError, onSubmit }: SearchProps) => {
 			autoComplete='off'>
 			<div className={styles.search}>
 				<label
-					htmlFor='seatch'
-					className={styles.label}>
+					htmlFor='search'
+					className={styles['search__label']}>
 					<SearchIcon />
 				</label>
 				<input
 					type='text'
-					className={styles.textField}
+					className={styles['search__input']}
 					id='search'
 					name='username'
 					placeholder='Search GitHub username...'
 				/>
-				{hasError && <span className={styles.error}>No results</span>}
-				<Button>Search</Button>
+				{hasError && (
+					<span className={styles['search__error']}>No results</span>
+				)}
+				<Button className={styles['search__button']}>Search</Button>
 			</div>
 		</form>
 	);

@@ -5,24 +5,29 @@
   body[data-theme='dark']
     --info-color: var(--white)
 
-.infoItem
+.info-item
   color: var(--info-color)
   font-size: 0.75rem
   line-height: 1.5
   display: flex
   align-items: center
 
-  svg
-    fill: var(--info-color)
+  &__icon
+    display: inline-flex
+    flex-shrink: 0
     margin-right: 1rem
     width: 20px
 
-  &.empty
+    svg
+      fill: var(--info-color)
+      width: 100%
+
+  &--empty
     opacity: 0.75
 
-.link
-  text-decoration: none
-  color: var(--info-color)
+  &__link
+    text-decoration: none
+    color: var(--info-color)
 
-  &:hover
-    text-decoration: underline
+    &:hover
+      text-decoration: underline

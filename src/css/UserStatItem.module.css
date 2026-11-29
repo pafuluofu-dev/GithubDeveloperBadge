@@ -1,1 +1,0 @@
-:global body[data-theme=light]{--stat-color: var(--gray-300)}:global body[data-theme=dark]{--stat-color: var(--white)}.info{display:flex;flex-direction:column;gap:.5rem}.infoTitle{color:var(--gray-200);font-size:.75rem;line-height:1.5}.infoNumber{font-size:1.25rem;font-weight:700;line-height:1.5}/*# sourceMappingURL=UserStatItem.module.css.map */

@@ -7,24 +7,23 @@
     --switcher-color: var(--white)
     --switcher-color-hover: var(--gray-100)
 
-.themeSwitcher
+.theme-switcher
   display: flex
   align-items: center
   gap: 1rem
   cursor: pointer
 
-  span
+  &__label
     color: var(--switcher-color)
     font-size: 0.75rem
     text-transform: uppercase
     letter-spacing: 2.5px
 
-  &:hover
-    span
-      color: var(--switcher-color-hover)
+  &:hover &__label
+    color: var(--switcher-color-hover)
 
-    svg
-      fill: var(--switcher-color-hover)
+  &:hover &__icon
+    fill: var(--switcher-color-hover)
 
-.icon
-  fill: var(--switcher-color)
+  &__icon
+    fill: var(--switcher-color)

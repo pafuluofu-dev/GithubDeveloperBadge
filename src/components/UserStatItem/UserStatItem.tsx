@@ -6,8 +6,8 @@ interface UserStatItemProps {
 }
 
 export const UserStatItem = ({ title, value }: UserStatItemProps) => (
-	<div className={styles.info}>
-		<div className={styles.infoTitle}>{title}</div>
-		<div className={styles.infoNumber}>{value}</div>
+	<div className={styles['user-stat-item']}>
+		<div className={styles['user-stat-item__title']}>{title}</div>
+		<div className={styles['user-stat-item__number']}>{value}</div>
 	</div>
 );

@@ -14,10 +14,10 @@ export const ThemeSwitcher = () => {
 
 	return (
 		<div
-			className={styles.themeSwitcher}
+			className={styles['theme-switcher']}
 			onClick={() => setDark(!isDark)}>
-			<span>{themeText}</span>
-			<ThemeIcon className={styles.themeIcon} />
+			<span className={styles['theme-switcher__label']}>{themeText}</span>
+			<ThemeIcon className={styles['theme-switcher__icon']} />
 		</div>
 	);
 };
