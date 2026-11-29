@@ -17,6 +17,7 @@ export const UserStat = ({ repos, followers, following }: UserStatProps) => (
 			title='Following'
 			value={following}
 		/>
+
 		<UserStatItem
 			title='Followers'
 			value={followers}
