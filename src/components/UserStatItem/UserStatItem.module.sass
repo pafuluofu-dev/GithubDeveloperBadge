@@ -1,0 +1,21 @@
+:global
+  body[data-theme='light']
+    --stat-color: var(--gray-300)
+
+  body[data-theme='dark']
+    --stat-color: var(--white)
+
+.info
+  display: flex
+  flex-direction: column
+  gap: 0.5rem
+
+  &Title
+    color: var(--gray-200)
+    font-size: 0.75rem
+    line-height: 1.5
+
+  &Number
+    font-size: 1.25rem
+    font-weight: 700
+    line-height: 1.5
